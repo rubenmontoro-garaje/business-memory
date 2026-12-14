@@ -36,6 +36,8 @@ copilot plugin install business-memory@business-memory
 
 Para que el hook de memoria actúe en Copilot CLI, la memoria tiene que estar activada (`/memory on`).
 
+Copilot CLI pide permiso para leer fuera de la carpeta de trabajo. La primera vez que la skill lea las decisiones, aprueba el acceso a `~/.business-memory`, o arranca con `copilot --add-dir ~/.business-memory`.
+
 ## Actualización
 
 ```text
