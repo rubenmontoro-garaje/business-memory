@@ -1,0 +1,16 @@
+{
+  "name": "business-memory",
+  "owner": {
+    "name": "Rubén Montoro"
+  },
+  "plugins": [
+    {
+      "name": "business-memory",
+      "source": "./",
+      "description": "Memoria de negocio: las decisiones viven en un repositorio Git. Una skill para consultarlas y proponerlas por pull request, y hooks que vigilan lo que entra en la memoria."
+    }
+  ],
+  "metadata": {
+    "description": "Catálogo del plugin business-memory: memoria de negocio en un repositorio Git."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "description": "business-memory: comprueba la versión de las decisiones al iniciar sesión y detiene una vez cada escritura en la memoria automática.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/check-version.js\"", "timeout": 30 }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/memory-hook.js\"", "timeout": 20 }
+        ]
+      }
+    ]
+  }
+}

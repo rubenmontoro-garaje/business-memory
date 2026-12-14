@@ -1,0 +1,11 @@
+{
+  "name": "business-memory",
+  "version": "0.1.0",
+  "description": "Memoria de negocio: las decisiones viven en un repositorio Git. Una skill para consultarlas y proponerlas por pull request, y hooks que vigilan lo que entra en la memoria.",
+  "author": { "name": "Rubén Montoro" },
+  "homepage": "https://github.com/rubenmontoro-garaje/business-memory",
+  "repository": "https://github.com/rubenmontoro-garaje/business-memory",
+  "license": "MIT",
+  "skills": "skills/",
+  "hooks": "com.github.copilot/hooks/hooks.json"
+}

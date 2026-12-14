@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "node -e \"const p=require('path'),f=require('fs'),o=require('os'),e=process.env,h=p.join(e.COPILOT_HOME||p.join(o.homedir(),'.copilot'),'installed-plugins'),c=[e.COPILOT_PLUGIN_ROOT,e.PLUGIN_ROOT,e.CLAUDE_PLUGIN_ROOT,process.cwd()];try{for(const m of f.readdirSync(h))for(const d of f.readdirSync(p.join(h,m)))if(d.startsWith('business-memory'))c.push(p.join(h,m,d))}catch{}const s=c.filter(Boolean).map(d=>p.join(d,'scripts','check-version.js')).find(x=>f.existsSync(x));if(s)require(s)\"",
+        "powershell": "node -e \"const p=require('path'),f=require('fs'),o=require('os'),e=process.env,h=p.join(e.COPILOT_HOME||p.join(o.homedir(),'.copilot'),'installed-plugins'),c=[e.COPILOT_PLUGIN_ROOT,e.PLUGIN_ROOT,e.CLAUDE_PLUGIN_ROOT,process.cwd()];try{for(const m of f.readdirSync(h))for(const d of f.readdirSync(p.join(h,m)))if(d.startsWith('business-memory'))c.push(p.join(h,m,d))}catch{}const s=c.filter(Boolean).map(d=>p.join(d,'scripts','check-version.js')).find(x=>f.existsSync(x));if(s)require(s)\"",
+        "timeoutSec": 30
+      }
+    ],
+    "preToolUse": [
+      {
+        "type": "command",
+        "bash": "node -e \"const p=require('path'),f=require('fs'),o=require('os'),e=process.env,h=p.join(e.COPILOT_HOME||p.join(o.homedir(),'.copilot'),'installed-plugins'),c=[e.COPILOT_PLUGIN_ROOT,e.PLUGIN_ROOT,e.CLAUDE_PLUGIN_ROOT,process.cwd()];try{for(const m of f.readdirSync(h))for(const d of f.readdirSync(p.join(h,m)))if(d.startsWith('business-memory'))c.push(p.join(h,m,d))}catch{}const s=c.filter(Boolean).map(d=>p.join(d,'scripts','memory-hook.js')).find(x=>f.existsSync(x));if(s)require(s)\"",
+        "powershell": "node -e \"const p=require('path'),f=require('fs'),o=require('os'),e=process.env,h=p.join(e.COPILOT_HOME||p.join(o.homedir(),'.copilot'),'installed-plugins'),c=[e.COPILOT_PLUGIN_ROOT,e.PLUGIN_ROOT,e.CLAUDE_PLUGIN_ROOT,process.cwd()];try{for(const m of f.readdirSync(h))for(const d of f.readdirSync(p.join(h,m)))if(d.startsWith('business-memory'))c.push(p.join(h,m,d))}catch{}const s=c.filter(Boolean).map(d=>p.join(d,'scripts','memory-hook.js')).find(x=>f.existsSync(x));if(s)require(s)\"",
+        "timeoutSec": 20
+      }
+    ]
+  }
+}
